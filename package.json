@@ -1,0 +1,8 @@
+{
+  "name": "ntc-cloud-vitrine",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Vitrine do NTC Cloud: amostras de código e documentação",
+  "engines": { "node": ">=22" },
+  "scripts": { "test": "node --test \"samples/**/*.test.js\"" }
+}
